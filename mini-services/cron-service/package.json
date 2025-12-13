@@ -1,0 +1,26 @@
+{
+  "name": "teams-bot-cron-service",
+  "version": "1.0.0",
+  "description": "Service cron pour le bot Microsoft Teams",
+  "main": "index.ts",
+  "scripts": {
+    "dev": "tsx watch index.ts",
+    "start": "tsx index.ts",
+    "build": "tsc",
+    "lint": "eslint . --ext .ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.0.0",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["teams", "bot", "cron", "microsoft"],
+  "author": "Z.ai",
+  "license": "MIT"
+}
